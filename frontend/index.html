@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Say hello</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Say hello</h1>
+      <p>Leave your name and email, and we'll send you a thank-you.</p>
+
+      <form id="signup-form">
+        <label for="name">Name</label>
+        <input id="name" name="name" autocomplete="name" maxlength="80" required />
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required />
+
+        <button type="submit">Send</button>
+      </form>
+
+      <p id="message" role="status"></p>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

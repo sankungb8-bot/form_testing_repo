@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: #1c2b27;
+  background: #eef3f0;
+}
+
+main {
+  max-width: 24rem;
+  margin: 12vh auto 0;
+  padding: 1.5rem;
+}
+
+form {
+  display: grid;
+  gap: 0.5rem;
+}
+
+input,
+button {
+  font: inherit;
+  padding: 0.7rem;
+  border: 1px solid #7d918a;
+  border-radius: 6px;
+}
+
+input {
+  margin-bottom: 0.75rem;
+}
+
+button {
+  color: white;
+  background: #17634d;
+  border-color: #17634d;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
